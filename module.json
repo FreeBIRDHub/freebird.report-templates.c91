@@ -1,0 +1,74 @@
+{
+  "artefact_paths": "module",
+  "artefacts": [
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_structure_item_to_header.csv",
+      "rows_written": 309,
+      "semantic_type": "cube_structure_item_to_header",
+      "sha256": "10f5f90c6600a8df1b4b2eb48fa67e9d5e1dc2db2f5a373fdba9508b9bd73164",
+      "source_file": "artefacts/smcubes_artefacts/cube_structure_item_to_header.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_to_table.csv",
+      "rows_written": 1,
+      "semantic_type": "cube_to_table",
+      "sha256": "792c07c6e8b4fb346e27acd3ed4abc44a09c243730302041d1d2115ae757c92e",
+      "source_file": "artefacts/smcubes_artefacts/cube_to_table.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/header.csv",
+      "rows_written": 128,
+      "semantic_type": "header",
+      "sha256": "ec8c68e052b3790807ced410e616b3ed670f561e5beda3622442610dba47048b",
+      "source_file": "artefacts/smcubes_artefacts/header.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/rendering_table.csv",
+      "rows_written": 3,
+      "semantic_type": "rendering_table",
+      "sha256": "780eb463f49193565a3a3452e0ea4696523047c1d6b75e11a0f1e0366b950859",
+      "source_file": "artefacts/smcubes_artefacts/rendering_table.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/table_cell.csv",
+      "rows_written": 845,
+      "semantic_type": "table_cell",
+      "sha256": "e5718b223275f590e26754bce182ee03ad259ee9e7a4992f1d9019e8ca01a908",
+      "source_file": "artefacts/smcubes_artefacts/table_cell.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/table_header.csv",
+      "rows_written": 128,
+      "semantic_type": "table_header",
+      "sha256": "5fe32fa6fad371dda6ca4852805cea3966b6a24409d77467c7d57fc010972f01",
+      "source_file": "artefacts/smcubes_artefacts/table_header.csv"
+    }
+  ],
+  "dependency_types": {
+    "derived_from": [],
+    "references": [
+      "freebird.reference-definitions.c91"
+    ]
+  },
+  "dependency_versions": {
+    "freebird.reference-definitions.c91": "v1.3.0"
+  },
+  "description": "C91 additions composed with unchanged FINREP modules.",
+  "module_id": "freebird.report-templates.c91",
+  "module_type": "non_reference_report_template",
+  "publication_release": "v1.3.0",
+  "repository_source": {
+    "branch": "v1.3.0",
+    "path": ".",
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.report-templates.c91"
+  },
+  "smcubes_standard": "2.0",
+  "status": "release",
+  "version": "v1.3.0"
+}

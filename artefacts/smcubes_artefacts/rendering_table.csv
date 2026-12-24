@@ -1,0 +1,4 @@
+MAINTENANCE_AGENCY_ID,TABLE_ID,NAME,CODE,DESCRIPTION,HAS_OPEN_COLUMNS,HAS_OPEN_ROWS,HAS_OPEN_SHEETS,VALID_FROM,VALID_TO
+FREEBIRD,LOCAL_COREP_C_91_01_COREP_CONSULTATION_2027,C_91.01,C_91.01,consultation_design_not_final_reporting_requirement,false,false,false,,
+FREEBIRD,LOCAL_COREP_C_91_00_COREP_4_2_1,C91 EBA DPM output structure,C_91.00,"DPM 4.3 TableVersion 7223, introduced in release 4.2. Authoritative property/member header annotations and metric properties.",false,false,false,,
+FREEBIRD,C_91.00,C91 BIRD reference output structure,C_91.00,"DPM 4.3 TableVersion 7223, introduced in release 4.2. Headers and cells derived by applying semantic mappings.",false,false,false,,
